@@ -1,0 +1,30 @@
+# Private keys
+*.pem
+*.key
+*.ppk
+
+# AWS credentials
+.aws/
+credentials
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+*.tfplan
+
+# Logs and temporary files
+*.log
+*.tmp
+
+# macOS
+.DS_Store
+
+# IDE
+.idea/
